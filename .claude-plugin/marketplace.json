@@ -1,6 +1,6 @@
 {
   "name": "nodevista",
-  "description": "Nodevista's official plugin for Claude.",
+  "description": "The Nodevista plugin for Claude, by Nodevista.",
   "owner": { "name": "Nodevista", "email": "support@nodevista.com" },
   "plugins": [
     {
