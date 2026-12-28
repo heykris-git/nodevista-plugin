@@ -1,0 +1,12 @@
+{
+  "name": "nodevista",
+  "description": "Nodevista's official plugin for Claude.",
+  "owner": { "name": "Nodevista", "email": "support@nodevista.com" },
+  "plugins": [
+    {
+      "name": "nodevista",
+      "source": "./",
+      "description": "Work in your Nodevista portal from Claude, with your own permissions."
+    }
+  ]
+}

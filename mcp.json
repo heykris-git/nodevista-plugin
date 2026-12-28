@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "nodevista": {
+      "type": "streamable-http",
+      "url": "https://nodevista.com/api/v1/assistant",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://nodevista.com/oauth/authorize",
+            "tokenUrl": "https://nodevista.com/api/v1/oauth/token",
+            "registrationUrl": "https://nodevista.com/api/v1/oauth/register",
+            "baseScopes": ["mcp"],
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

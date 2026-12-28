@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nodevista",
+  "displayName": "Nodevista",
+  "version": "1.0.0",
+  "description": "Work in your Nodevista portal from Gemini: companies, deals, tickets, tasks, roadmap, documents and reports.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Nodevista",
+    "email": "support@nodevista.com",
+    "url": "https://nodevista.com"
+  },
+  "homepage": "https://nodevista.com/ai-assistants",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "support", "product", "reports"],
+  "suggestedPrompts": [
+    "Which of my open deals have gone quiet?",
+    "Which support tickets have waited longest for a reply?",
+    "Brief me on a company before my next meeting"
+  ]
+}

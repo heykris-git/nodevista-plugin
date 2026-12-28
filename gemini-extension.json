@@ -1,0 +1,9 @@
+{
+  "name": "nodevista",
+  "version": "1.0.0",
+  "description": "Work in your Nodevista portal from Gemini: companies, deals, tickets, tasks, roadmap, documents and reports.",
+  "mcpServers": {
+    "nodevista": { "httpUrl": "https://nodevista.com/api/v1/assistant" }
+  },
+  "contextFileName": "GEMINI.md"
+}

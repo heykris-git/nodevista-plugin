@@ -1,0 +1,14 @@
+{
+  "name": "nodevista",
+  "displayName": "Nodevista",
+  "version": "1.0.0",
+  "description": "Work in your Nodevista portal from Claude: companies, deals, tickets, tasks, roadmap, documents and reports, with your own permissions.",
+  "author": {
+    "name": "Nodevista",
+    "email": "support@nodevista.com",
+    "url": "https://nodevista.com"
+  },
+  "homepage": "https://nodevista.com/ai-assistants",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "support", "product", "reports"]
+}

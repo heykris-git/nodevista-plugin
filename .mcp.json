@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "nodevista": { "type": "http", "url": "https://nodevista.com/api/v1/assistant" }
+  }
+}

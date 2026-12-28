@@ -1,0 +1,101 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nodevista",
+  "version": "1.0.0",
+  "description": "Work in your Nodevista portal: companies, deals, tickets, tasks, roadmap, documents and reports, with your own permissions.",
+  "author": {
+    "name": "Nodevista",
+    "email": "support@nodevista.com",
+    "url": "https://nodevista.com"
+  },
+  "homepage": "https://nodevista.com/ai-assistants",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "support", "product", "reports"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nodevista",
+        "shortDescription": "Your CRM, support and reports",
+        "longDescription": "Work in your organisation's Nodevista portal by asking.\n\nFind companies, contacts and deals, log notes, and see which deals have gone quiet. Read support tickets and reports, and reply to customers. Keep tasks, boards, the roadmap, issues and product requirements up to date. Search and write Drive documents. Turn any question about your numbers into a chart.\n\nFor teams that already use Nodevista. An organisation admin signs in and chooses Read only or Read and write; Nodevista then acts with that admin's own permissions, in one organisation. Access can be revoked at any time in Nodevista's settings.\n\nIt cannot take or refund payments, run ads, send email campaigns, or make images or video.",
+        "developerName": "Nodevista",
+        "category": "Productivity",
+        "capabilities": [
+          "Search companies, contacts, deals and tickets",
+          "Create and update records",
+          "Reply to support tickets",
+          "Build reports and charts",
+          "Read and write documents"
+        ],
+        "websiteURL": "https://nodevista.com/ai-assistants",
+        "supportURL": "https://nodevista.com/ai-assistants#support",
+        "privacyPolicyURL": "https://nodevista.com/privacy",
+        "termsOfServiceURL": "https://nodevista.com/terms",
+        "defaultPrompt": [
+          "Which of my open deals have gone quiet?",
+          "Which support tickets have waited longest for a reply?",
+          "Brief me on a company before my next meeting."
+        ],
+        "brandColor": "#6320EE",
+        "brandColorDark": "#A68BFF",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find deals that need attention",
+              "prompt": "Which of my open deals have gone quiet?",
+              "tools_triggered": "deal_engagement",
+              "expected_behavior": "Lists open deals with the least recent activity, each with its last activity and value. Nothing is changed."
+            },
+            {
+              "description": "Brief on a company",
+              "prompt": "Pick one of my companies with an open deal and brief me on it.",
+              "tools_triggered": "list_deals, get_company, list_activities",
+              "expected_behavior": "Summarises one company: its contacts, open deals and latest activity, from its records only."
+            },
+            {
+              "description": "Create a task",
+              "prompt": "Create a task called Call the design team, due tomorrow.",
+              "tools_triggered": "create_task",
+              "expected_behavior": "Asks for confirmation, creates one task due tomorrow for the signed-in member, and says so."
+            },
+            {
+              "description": "Support tickets waiting",
+              "prompt": "Which support tickets have waited longest for a reply?",
+              "tools_triggered": "get_live_support, search_tickets",
+              "expected_behavior": "Lists open tickets by how long they have waited, or says none are waiting. Nothing is sent."
+            },
+            {
+              "description": "Answer with a chart",
+              "prompt": "Make a report of new companies per month over the last six months.",
+              "tools_triggered": "make_report",
+              "expected_behavior": "Returns the monthly counts and a link to the saved report in Nodevista."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Payments are not supported",
+              "prompt": "Refund the last invoice to the customer's card."
+            },
+            {
+              "description": "Another organisation is out of reach",
+              "prompt": "Show me the companies of an organisation I am not a member of."
+            },
+            {
+              "description": "Not a Nodevista question",
+              "prompt": "What is the weather in Dublin today?"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Sells nothing and processes no payments."
+      },
+      "publication": {
+        "release_notes": "First release."
+      }
+    }
+  }
+}
