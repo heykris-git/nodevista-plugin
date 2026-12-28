@@ -7,10 +7,10 @@ You need a Nodevista account and to be an admin of your organisation. You sign i
 ## Install
 
 - **Claude:** Customize → Connectors → find Nodevista, or add `https://nodevista.com/api/v1/assistant` as a custom connector.
-- **Claude Code:** `/plugin marketplace add <this repository>`, then `/plugin install nodevista@nodevista`.
+- **Claude Code:** `/plugin marketplace add heykris-git/nodevista-plugin`, then `/plugin install nodevista@nodevista`.
 - **ChatGPT:** Plugins → find Nodevista → Connect.
-- **Gemini CLI:** `gemini extensions install <this repository's URL>`.
-- **Antigravity:** `agy plugin install <this repository's URL>`.
+- **Gemini CLI:** `gemini extensions install https://github.com/heykris-git/nodevista-plugin`.
+- **Antigravity:** `agy plugin install https://github.com/heykris-git/nodevista-plugin`.
 
 Every other way, and help: [nodevista.com/ai-assistants](https://nodevista.com/ai-assistants)
 
